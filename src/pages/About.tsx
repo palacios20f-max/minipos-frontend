@@ -1,6 +1,6 @@
 export default function AboutPage(){
   return(
-    <h1>holaaaaaaaaaaaaaaaaaa</h1>
+    <h1>klkkkkkkkkkk</h1>
   )
     
   
